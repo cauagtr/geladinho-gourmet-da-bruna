@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>50 Receitas de Geladinho Gourmet + Guia de Como Vender</title>
+<meta name="description" content="50 receitas de geladinho gourmet com base cremosa, mais um guia de como vender pelo WhatsApp e Instagram. R$ 19,90, acesso na hora.">
+<meta name="claude:search" content="landing page geladinho gourmet 50 receitas guia de vendas kiwify cronometro depoimentos">
+<meta property="og:title" content="50 Receitas de Geladinho Gourmet">
+<meta property="og:description" content="Base cremosa, 50 sabores e guia de como vender. R$ 19,90.">
+<meta property="og:image" content="assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<!--
+DESIGN PLAN
+VOICE: gente de cozinha falando com gente de cozinha. Frases curtas, sem slogan de agência.
+IDEA: caderno de receitas da família: papel, fita adesiva, foto polaroide, anotação à mão na margem.
+PICTURE: fotos dos geladinhos como polaroides tortas presas com fita; índice das receitas em papel pautado.
+COLOUR and TYPE: papel #F6EEE3, chocolate #2E1B17, framboesa #D9466F; Fraunces (serifa macia) nos títulos, Caveat para anotações à mão, DM Sans no texto.
+LAYOUT: mobile-first, coluna única com blocos assimétricos; barra do cronômetro fixa no topo; botão fixo embaixo no celular.
+-->
+<!-- PIXEL:START -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1161878169570108');fbq('track','PageView');fbq('track','ViewContent',{content_name:'50 Receitas de Geladinho Gourmet',value:19.90,currency:'BRL'});
+</script>
+<!-- PIXEL:END -->
+<style>
+:root{--papel:#F6EEE3;--papel2:#EFE3D3;--choco:#2E1B17;--rosa:#D9466F;--rosa2:#B8325A;--muted:#6E5A52;--fita:rgba(242,214,160,.85);--verde:#2C8C57}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",system-ui,sans-serif;color:var(--choco);background:var(--papel);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;
+background-image:radial-gradient(rgba(46,27,23,.035) 1px,transparent 1px);background-size:4px 4px}
+img{display:block;max-width:100%}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:800;letter-spacing:-.02em;line-height:1.05}
+h2{font-size:clamp(32px,5.4vw,50px);margin-bottom:14px}
+.hand{font-family:Caveat,cursive;font-weight:700;color:var(--rosa);font-size:26px;line-height:1.1}
+.lead{font-size:18px;color:var(--muted);max-width:560px}
+section{padding:76px 0}
+u.mark{text-decoration:none;background:linear-gradient(transparent 62%,rgba(217,70,111,.28) 62%);padding:0 2px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--rosa);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:17px 30px;border-radius:12px;box-shadow:0 5px 0 var(--rosa2);transition:transform .1s,box-shadow .1s}
+.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--rosa2)}
+.btn:active{transform:translateY(5px);box-shadow:none}
+.mini{font-size:14px;color:var(--muted);margin-top:12px}
+
+/* timer */
+.timer{position:sticky;top:0;z-index:60;background:var(--choco);color:#F6EEE3;font-size:14px;padding:9px 16px;text-align:center;display:none}
+.timer.on{display:block}
+.timer.urg{background:#B8325A}
+.timer.urg .clock{animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.55}}
+.de{color:var(--muted);font-size:20px;font-weight:500;margin-right:-4px}
+.final .tm{font-size:30px}
+body.expirou .de{display:none}
+.timer b{color:#FFC7D5;font-weight:700}
+.timer .clock{font-variant-numeric:tabular-nums;font-weight:700;background:rgba(255,255,255,.1);padding:2px 8px;border-radius:6px;margin-left:6px;white-space:nowrap}
+
+/* hero */
+.hero{padding:40px 0 70px}
+.brand{font-family:Fraunces,serif;font-weight:800;font-size:20px;margin-bottom:40px}
+.brand span{font-family:Caveat,cursive;color:var(--rosa);font-size:26px;font-weight:700;margin-left:4px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(42px,7vw,74px);margin-bottom:20px}
+.hero .lead{margin-bottom:26px}
+.price{display:flex;align-items:center;gap:14px;margin-bottom:22px;flex-wrap:wrap}
+.price .v{font-family:Fraunces,serif;font-weight:800;font-size:44px}
+.price .hand{font-size:24px;transform:rotate(-3deg)}
+
+.polaroid{background:#fff;padding:12px 12px 46px;box-shadow:0 2px 3px rgba(0,0,0,.08),0 14px 30px rgba(46,27,23,.16);position:relative}
+.polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.polaroid figcaption{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-family:Caveat,cursive;font-size:24px;font-weight:700;color:var(--choco)}
+.polaroid::before{content:"";position:absolute;top:-12px;left:50%;width:96px;height:26px;margin-left:-48px;background:var(--fita);transform:rotate(-3deg);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.hero-photo{position:relative;justify-self:center;width:min(360px,86vw)}
+.hero-photo .polaroid{transform:rotate(2.5deg)}
+.hero-photo .polaroid img{aspect-ratio:3/4}
+.hero-photo .note{transform:rotate(-3deg);margin-top:20px;text-align:center}
+
+
+/* material */
+.material{background:#fff;border-top:1px solid var(--papel2);border-bottom:1px solid var(--papel2)}
+.mat-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.mat-grid img{border-radius:6px}
+.pdfs{margin-top:24px;display:grid;gap:18px}
+.pdfs div{border-left:4px solid var(--rosa);padding:2px 0 2px 16px}
+.pdfs b{display:block;font-size:18px}
+.pdfs p{color:var(--muted);font-size:16px}
+
+/* galeria */
+.gal-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:46px}
+.gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:26px 20px}
+.gallery .polaroid{padding:9px 9px 38px}
+.gallery .polaroid figcaption{font-size:21px;bottom:7px}
+.gallery .polaroid::before{width:64px;margin-left:-32px;height:20px;top:-9px}
+.gallery .polaroid:nth-child(1){transform:rotate(-2deg)}
+.gallery .polaroid:nth-child(2){transform:rotate(1.5deg) translateY(10px)}
+.gallery .polaroid:nth-child(3){transform:rotate(-1deg)}
+.gallery .polaroid:nth-child(4){transform:rotate(2.2deg) translateY(6px)}
+.gallery .polaroid:nth-child(5){transform:rotate(-1.6deg)}
+.gallery .polaroid:nth-child(6){transform:rotate(1.2deg)}
+.gallery .polaroid:nth-child(7){transform:rotate(-2.4deg) translateY(8px)}
+.gallery .polaroid:nth-child(8){transform:rotate(.8deg)}
+.gallery .polaroid:nth-child(9){transform:rotate(-1deg) translateY(10px)}
+.gallery .polaroid:nth-child(10){transform:rotate(2deg)}
+.tiny{font-size:12px;color:var(--muted);margin-top:22px}
+
+/* segredo */
+.segredo{background:var(--choco);color:var(--papel)}
+.seg-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.seg-grid img{border-radius:6px}
+.segredo .lead{color:#D9C6BC}
+.segredo .hand{color:#FFB3C6}
+.passos{margin-top:22px;display:grid;gap:12px;counter-reset:p}
+.passos p{padding-left:38px;position:relative;color:#E9DCD3}
+.passos p::before{counter-increment:p;content:counter(p);position:absolute;left:0;top:-2px;font-family:Caveat,cursive;font-size:30px;color:#FFB3C6;font-weight:700}
+
+/* indice */
+.indice{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:34px}
+.ficha{background:#FFFDF8;padding:28px 28px 24px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 24px rgba(46,27,23,.08);
+background-image:linear-gradient(transparent 31px,#E6EEF6 32px);background-size:100% 32px;background-position:0 58px;position:relative}
+.ficha::after{content:"";position:absolute;left:52px;top:0;bottom:0;width:1px;background:rgba(217,70,111,.35)}
+.ficha h3{font-size:24px;margin-bottom:12px;padding-left:40px}
+.ficha h3 small{font-family:Caveat,cursive;font-weight:700;color:var(--rosa);font-size:24px;margin-left:6px}
+.ficha ul{list-style:none;padding-left:40px;columns:2;column-gap:20px}
+.ficha li{line-height:32px;font-size:15.5px;break-inside:avoid}
+.ficha.f2{transform:rotate(.6deg)}.ficha.f1{transform:rotate(-.5deg)}
+
+.guia{margin-top:56px;display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+.guia ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}
+.guia li{padding-left:26px;position:relative;font-size:16px}
+.guia li::before{content:"✓";position:absolute;left:0;color:var(--rosa);font-weight:700}
+
+/* depoimentos */
+.depo{display:none;background:#fff;border-top:1px solid var(--papel2);border-bottom:1px solid var(--papel2)}
+.depo.on{display:block}
+.depo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px;align-items:start}
+.depo-card{background:var(--papel);padding:22px;border-radius:4px;position:relative}
+.depo-card:nth-child(odd){transform:rotate(-.8deg)}.depo-card:nth-child(even){transform:rotate(.7deg)}
+.depo-card p{font-size:16px;margin-bottom:12px}
+.depo-card b{font-size:14px}
+.depo-card span{display:block;font-size:13px;color:var(--muted)}
+.depo-card img{border-radius:8px;width:100%}
+.depo-card.ph{border:2px dashed rgba(217,70,111,.5);background:transparent;min-height:220px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted)}
+
+/* pra quem */
+.quem{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:30px}
+.quem h3{font-size:22px;margin-bottom:12px}
+.quem ul{list-style:none;display:grid;gap:10px}
+.quem li{padding-left:28px;position:relative}
+.quem .sim li::before{content:"✓";position:absolute;left:0;color:var(--verde);font-weight:700}
+.quem .nao li::before{content:"✕";position:absolute;left:0;color:#C4453E;font-weight:700}
+
+/* garantia */
+.gar{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:#fff;padding:30px;border-radius:6px;box-shadow:0 10px 24px rgba(46,27,23,.07)}
+.carimbo{width:132px;height:132px;border-radius:50%;border:3px solid var(--rosa);color:var(--rosa);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-12deg);font-family:Fraunces,serif;font-weight:800;line-height:1;text-align:center;box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 7px var(--rosa)}
+.carimbo b{font-size:48px}.carimbo span{font-size:13px;text-transform:uppercase;letter-spacing:1px}
+.gar h3{font-size:28px;margin-bottom:6px}
+.gar p{color:var(--muted)}
+
+/* faq */
+.faq{max-width:760px;margin:60px auto 0}
+.faq details{border-bottom:1px solid #DCCDBC}
+.faq summary{list-style:none;cursor:pointer;padding:18px 40px 18px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--rosa);font-weight:500}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 0 18px;color:var(--muted)}
+
+/* final */
+.final{text-align:center;background:var(--rosa);color:#fff}
+.final h2{font-size:clamp(36px,6vw,58px)}
+.final .lead{color:#FFE1E9;margin:0 auto 22px}
+.final .v{font-family:Fraunces,serif;font-weight:800;font-size:60px;margin-bottom:18px}
+.final .btn{background:#fff;color:var(--rosa);box-shadow:0 5px 0 #F2B3C4}
+.final .mini{color:#FFE1E9}
+.final .tm{font-family:Caveat,cursive;font-size:26px;font-weight:700;margin-bottom:6px;display:none}
+.final .tm.on{display:block}
+footer{background:var(--choco);color:#BFA99F;font-size:13px;padding:28px 0 110px;text-align:center}
+footer p+p{margin-top:6px}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(246,238,227,.97);backdrop-filter:blur(8px);border-top:1px solid #E2D3C1;padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:none;align-items:center;gap:14px;z-index:50;transform:translateY(110%);transition:transform .25s}
+.sticky.on{transform:none}
+.sticky .p{font-family:Fraunces,serif;font-weight:800;font-size:24px;line-height:1}
+.sticky .p small{display:block;font-family:"DM Sans",sans-serif;font-weight:500;font-size:11px;color:var(--muted);margin-top:3px}
+.sticky .btn{flex:1;padding:14px;font-size:16px}
+
+@media (max-width:860px){
+  section{padding:58px 0}
+  .hero{padding:26px 0 56px}.brand{margin-bottom:26px}
+  .hero-grid,.mat-grid,.seg-grid,.indice,.guia,.quem{grid-template-columns:1fr}
+  .hero .btn{width:100%}
+  .hero-photo{margin-top:10px}
+  .gallery{grid-template-columns:repeat(2,1fr);gap:24px 16px}
+  .depo-grid{grid-template-columns:1fr}
+  .ficha ul{columns:1}
+  .guia ul{grid-template-columns:1fr}
+  .gar{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .sticky{display:flex}
+}
+</style>
+</head>
+<body>
+
+<div class="timer" id="timer"><span id="timerTxt">⏳ Oferta de lançamento: <b>R$ 19,90</b> acaba em</span> <span class="clock" id="clock">09:00</span></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">Geladinho<span>gourmet</span></div>
+    <div class="hero-grid">
+      <div>
+        <h1>O geladinho que derrete na boca, <u class="mark">não nos dentes</u>.</h1>
+        <p class="lead">São 50 receitas com a base cremosa que não cristaliza: Ninho com Nutella, brigadeiro, maracujá trufado, pistache... E um guia pra você vender no WhatsApp, no Instagram e no bairro.</p>
+        <div class="price"><s class="de">R$ 24,90</s><span class="v preco">R$ 19,90</span><span class="hand" id="heroNota">só nos próximos <span class="mm">9</span> minutos</span></div>
+        <a class="btn" href="#" data-checkout>Quero as 50 receitas</a>
+        <p class="mini">Chega no seu e-mail na hora · Pix ou cartão · 7 dias de garantia</p>
+      </div>
+      <div class="hero-photo">
+        <figure class="polaroid">
+          <!-- VIDEO: troque o img por <video src="assets/video.mp4" poster="assets/poster.jpg" autoplay muted loop playsinline style="width:100%;aspect-ratio:3/4;object-fit:cover"></video> -->
+          <img src="assets/poster.jpg" alt="Bruna na cozinha segurando um geladinho gourmet">
+          <figcaption>o segredo é o ponto do creme</figcaption>
+        </figure>
+        <div class="note hand">feito em casa, com coisa de mercado</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="material">
+  <div class="wrap mat-grid">
+    <img src="assets/material.jpg" alt="O livro de receitas e o guia de vendas abertos no tablet e no celular" loading="lazy">
+    <div>
+      <p class="hand">o que chega pra você</p>
+      <h2>Dois PDFs. Abre no celular e vai pra cozinha.</h2>
+      <p class="lead">Não é curso. Não tem aula de 40 minutos. É receita com quantidade, rendimento e modo de fazer.</p>
+      <div class="pdfs">
+        <div><b>50 Receitas de Geladinho Gourmet</b><p>As bases (cremosa, de fruta e ganache) e os 50 sabores, separados por tipo.</p></div>
+        <div><b>Guia de Como Vender Geladinho Online</b><p>Custo, preço, embalagem, foto, Instagram, WhatsApp e venda no bairro.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="gal-head">
+      <div><p class="hand">alguns dos 50</p><h2>Escolhe o primeiro.</h2></div>
+      <a class="btn" href="#" data-checkout>Quero fazer esses</a>
+    </div>
+    <div class="gallery">
+      <figure class="polaroid"><img src="assets/sabor-ninho-nutella.jpg" alt="Geladinho de Ninho com Nutella mordido" loading="lazy"><figcaption>ninho c/ nutella</figcaption></figure>
+      <figure class="polaroid"><img src="assets/sabor-chocolate.jpg" alt="Geladinhos de chocolate" loading="lazy"><figcaption>chocolate</figcaption></figure>
+      <figure class="polaroid"><img src="assets/sabor-morango.jpg" alt="Geladinhos de morango" loading="lazy"><figcaption>morango</figcaption></figure>
+      <figure class="polaroid"><img src="assets/sabor-maracuja.jpg" alt="Geladinhos de maracujá" loading="lazy"><figcaption>maracujá</figcaption></figure>
+      <figure class="polaroid"><img src="assets/sabor-cookies.jpg" alt="Geladinhos de cookies and cream" loading="lazy"><figcaption>cookies</figcaption></figure>
+      <figure class="polaroid"><img src="assets/sabor-amendoim.jpg" alt="Geladinhos de amendoim" loading="lazy"><figcaption>amendoim</figcaption></figure>
+      <figure class="polaroid"><img src="assets/sabor-limao.jpg" alt="Geladinhos de limão" loading="lazy"><figcaption>limão</figcaption></figure>
+      <figure class="polaroid"><img src="assets/sabor-doce-de-leite.jpg" alt="Geladinhos de doce de leite" loading="lazy"><figcaption>doce de leite</figcaption></figure>
+      <figure class="polaroid"><img src="assets/sabor-beijinho.jpg" alt="Geladinhos de beijinho" loading="lazy"><figcaption>beijinho</figcaption></figure>
+      <figure class="polaroid"><img src="assets/sabor-frutas-vermelhas.jpg" alt="Geladinhos de frutas vermelhas" loading="lazy"><figcaption>frutas vermelhas</figcaption></figure>
+    </div>
+    <p class="tiny">Imagens ilustrativas.</p>
+  </div>
+</section>
+
+<section class="segredo">
+  <div class="wrap seg-grid">
+    <img src="assets/sabores4.jpg" alt="Quatro geladinhos: chocolate, morango, maracujá e paçoca" loading="lazy">
+    <div>
+      <p class="hand">por que o seu fica duro</p>
+      <h2>Geladinho de suco congela em cristal. O cremoso, não.</h2>
+      <p class="lead">A diferença tá na base. O livro começa por ela, antes de qualquer sabor:</p>
+      <div class="passos">
+        <p>A base cremosa cozida, que dá a textura de sorvete.</p>
+        <p>O ponto certo do creme antes de desligar o fogo.</p>
+        <p>Como ensacar sem vazar e congelar sem formar gelo.</p>
+      </div>
+      <p class="lead" style="margin-top:18px">Acertou a base, os 50 sabores viram variação dela.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="hand">o índice</p>
+    <h2>Tá tudo aqui dentro.</h2>
+    <div class="indice">
+      <div class="ficha f1"><h3>Cremosos clássicos <small>14</small></h3><ul>
+        <li>Ninho</li><li>Ninho com Nutella</li><li>Chocolate</li><li>Brigadeiro</li><li>Beijinho</li><li>Paçoca</li><li>Amendoim cremoso</li><li>Prestígio</li><li>Maltado crocante</li><li>Cookies &amp; cream</li><li>Doce de leite</li><li>Churros</li><li>Capuccino</li><li>Pudim</li></ul></div>
+      <div class="ficha f2"><h3>Trufados <small>10</small></h3><ul>
+        <li>Maracujá</li><li>Morango c/ chocolate</li><li>Ninho</li><li>Limão</li><li>Coco</li><li>Ninho c/ morango</li><li>Chocolate branco</li><li>Doce de leite</li><li>Pistache</li><li>Cookies</li></ul></div>
+      <div class="ficha f2"><h3>Frutas cremosas <small>12</small></h3><ul>
+        <li>Morango</li><li>Mousse de maracujá</li><li>Mousse de limão</li><li>Abacaxi com coco</li><li>Manga</li><li>Banana com canela</li><li>Açaí com Ninho</li><li>Uva</li><li>Romeu e Julieta</li><li>Frutas vermelhas</li><li>Coco queimado</li><li>Cupuaçu</li></ul></div>
+      <div class="ficha f1"><h3>Sobremesa, refrescantes e leves <small>14</small></h3><ul>
+        <li>Torta de limão</li><li>Cheesecake</li><li>Pavê</li><li>Curau de milho</li><li>Bombom crocante</li><li>Choc. branco c/ avelã</li><li>Café c/ doce de leite</li><li>Napolitano</li><li>Limão (sem leite)</li><li>Melancia c/ hortelã</li><li>Abacaxi c/ hortelã</li><li>Maracujá (sem leite)</li><li>Banana c/ cacau</li><li>Morango c/ iogurte</li></ul></div>
+    </div>
+
+    <div class="guia">
+      <div><p class="hand">+ o guia de vendas</p><h2 style="font-size:clamp(28px,4.4vw,40px)">Pra quem quer transformar em renda extra.</h2></div>
+      <ul>
+        <li>Custo de cada geladinho e preço de venda</li>
+        <li>Higiene, regras da cidade e MEI</li>
+        <li>Embalagem e etiqueta</li>
+        <li>Fotos e ideias de Reels</li>
+        <li>Stories e legendas</li>
+        <li>WhatsApp Business e Status</li>
+        <li>Grupos do bairro e Marketplace</li>
+        <li>Encomendas, entrega e pagamento</li>
+      </ul>
+    </div>
+    <div style="text-align:center;margin-top:44px"><a class="btn" href="#" data-checkout>Quero as receitas e o guia</a></div>
+  </div>
+</section>
+
+<section class="depo" id="depo">
+  <div class="wrap">
+    <p class="hand">quem já fez</p>
+    <h2>O que estão falando.</h2>
+    <div class="depo-grid" id="depoGrid"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>É pra você?</h2>
+    <div class="quem">
+      <div class="sim"><h3>Sim, se você…</h3><ul>
+        <li>quer fazer geladinho bom pra família</li>
+        <li>quer vender na rua, no condomínio, na escola ou no trabalho</li>
+        <li>já vende e quer sabor novo no cardápio</li>
+        <li>prefere receita direta a curso comprido</li></ul></div>
+      <div class="nao"><h3>Não, se você…</h3><ul>
+        <li>quer dinheiro sem colocar a mão na massa</li>
+        <li>procura receita pra produção industrial</li>
+        <li>não tem freezer em casa</li></ul></div>
+    </div>
+
+    <div class="gar" style="margin-top:60px">
+      <div class="carimbo"><b>7</b><span>dias de<br>garantia</span></div>
+      <div><h3>Não gostou? Devolvemos tudo.</h3><p>Você tem 7 dias pra ler, testar e decidir. Se não for pra você, pede o reembolso na própria plataforma e recebe o valor inteiro de volta.</p></div>
+    </div>
+
+    <div class="faq">
+      <h2>Perguntas</h2>
+      <details><summary>Como recebo?</summary><p>Pagou, chegou. Os dois PDFs vão pro e-mail que você colocar na compra. No Pix é questão de minutos.</p></details>
+      <details><summary>É curso em vídeo?</summary><p>Não. São dois PDFs. Dá pra abrir no celular, no computador ou imprimir e deixar na cozinha.</p></details>
+      <details><summary>Preciso de equipamento?</summary><p>Panela, liquidificador, saquinho de geladinho e freezer. Os ingredientes são de mercado comum.</p></details>
+      <details><summary>Nunca fiz geladinho. Consigo?</summary><p>Consegue. O livro começa pela base cremosa, que é onde quase todo mundo erra no começo.</p></details>
+      <details><summary>Vou ganhar dinheiro?</summary><p>O guia ensina a calcular custo, preço e divulgar. Quanto você vende depende de você produzir, divulgar e da sua região. A gente não promete faturamento.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>7 dias de garantia. Pede o reembolso pela plataforma de pagamento e recebe o valor inteiro.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Bora encher o freezer?</h2>
+    <p class="lead">50 receitas + guia de como vender. Chega no seu e-mail na hora.</p>
+    <div class="tm" id="tmFinal"></div>
+    <s class="de" style="color:#FFE1E9">R$ 24,90</s><div class="v preco">R$ 19,90</div>
+    <a class="btn" href="#" data-checkout>Garantir minhas receitas</a>
+    <p class="mini">Pagamento seguro · Pix ou cartão · 7 dias de garantia</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Geladinho Gourmet</p>
+    <p>Este site não é afiliado ao Facebook nem à Meta. Imagens ilustrativas. Resultados de venda variam de pessoa pra pessoa.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky">
+  <div class="p"><span class="preco">R$ 19,90</span><small id="stickyNota">oferta acaba em <span class="mm2">09:00</span></small></div>
+  <a class="btn" href="#" data-checkout>Quero as receitas</a>
+</div>
+
+<script>
+/* =================== CONFIGURE AQUI =================== */
+
+// 1. Link do checkout da Kiwify
+var CHECKOUT_URL = 'https://pay.kiwify.com.br/SEU-LINK-AQUI';
+
+// 2. Oferta de 9 minutos por visitante. Quando zera, a página muda pro preço cheio
+//    e os botões passam a mandar pro CHECKOUT_NORMAL. Isso precisa ser de verdade:
+//    crie na Kiwify uma segunda oferta do mesmo produto a R$ 24,90 e cole o link aqui.
+var MINUTOS_OFERTA = 9;
+var PRECO_OFERTA = '19,90', VALOR_OFERTA = 19.90;
+var PRECO_NORMAL = '24,90', VALOR_NORMAL = 24.90;
+var CHECKOUT_NORMAL = 'https://pay.kiwify.com.br/LINK-DO-PRECO-CHEIO';
+
+// 3. Depoimentos REAIS (de quem comprou ou provou). Enquanto a lista estiver vazia, a seção não aparece.
+//    Print do WhatsApp:  { img: 'assets/depo1.jpg' }
+//    Texto:              { texto: 'Fiz o de Ninho e acabou no mesmo dia', nome: 'Carla', cidade: 'Curitiba' }
+var DEPOIMENTOS = [
+];
+
+/* ====================================================== */
+var MOSTRAR_EXEMPLO = false;
+(function(){
+  var KEY='gg_oferta_inicio', inicio;
+  try{ inicio = parseInt(localStorage.getItem(KEY),10); if(!inicio){ inicio = Date.now(); localStorage.setItem(KEY, inicio); } }catch(_){ inicio = Date.now(); }
+  var fim = inicio + MINUTOS_OFERTA*60000;
+  function ativa(){ return Date.now() < fim; }
+  function link(){
+    var base = ativa() ? CHECKOUT_URL : CHECKOUT_NORMAL;
+    var q = location.search ? location.search.slice(1) : '';
+    return q ? base + (base.indexOf('?')>-1?'&':'?') + q : base;
+  }
+  var btns = document.querySelectorAll('[data-checkout]');
+  btns.forEach(function(a){
+    a.href = link();
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      try{ if(window.fbq) fbq('track','InitiateCheckout',{value: ativa()?VALOR_OFERTA:VALOR_NORMAL, currency:'BRL'}); }catch(_){}
+      var u = link(); setTimeout(function(){ location.href = u; }, 150);
+    });
+  });
+
+  var bar = document.getElementById('timer'), clock = document.getElementById('clock'), tf = document.getElementById('tmFinal');
+  bar.classList.add('on'); tf.classList.add('on');
+  function expira(){
+    document.body.classList.add('expirou');
+    bar.classList.remove('urg');
+    document.getElementById('timerTxt').innerHTML = 'A oferta de lançamento acabou. Valor atual: <b>R$ '+PRECO_NORMAL+'</b>';
+    clock.style.display='none';
+    document.querySelectorAll('.preco').forEach(function(e){ e.textContent = 'R$ '+PRECO_NORMAL; });
+    document.getElementById('heroNota').textContent = 'pagamento único';
+    document.getElementById('stickyNota').textContent = 'acesso na hora';
+    tf.textContent = 'a oferta de R$ '+PRECO_OFERTA+' acabou';
+    btns.forEach(function(a){ a.href = link(); });
+  }
+  function tick(){
+    var s = Math.max(0, Math.ceil((fim - Date.now())/1000));
+    if(s === 0){ expira(); return false; }
+    var t = String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+    clock.textContent = t;
+    tf.textContent = 'R$ '+PRECO_OFERTA+' só por mais '+t;
+    document.querySelectorAll('.mm').forEach(function(e){ e.textContent = Math.ceil(s/60); });
+    document.querySelectorAll('.mm2').forEach(function(e){ e.textContent = t; });
+    bar.classList.toggle('urg', s <= 120);
+    return true;
+  }
+  if(tick()){ var iv = setInterval(function(){ if(!tick()) clearInterval(iv); }, 1000); }
+
+  // depoimentos
+  var g = document.getElementById('depoGrid'), sec = document.getElementById('depo');
+  function esc(x){ return String(x||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  if(DEPOIMENTOS.length){
+    DEPOIMENTOS.forEach(function(d){
+      var c = document.createElement('div'); c.className = 'depo-card';
+      c.innerHTML = d.img ? '<img src="'+esc(d.img)+'" alt="Print de depoimento" loading="lazy">'
+        : '<p>“'+esc(d.texto)+'”</p><b>'+esc(d.nome)+'</b>'+(d.cidade?'<span>'+esc(d.cidade)+'</span>':'');
+      g.appendChild(c);
+    });
+    sec.classList.add('on');
+  } else if(MOSTRAR_EXEMPLO){
+    for(var i=1;i<=3;i++){ var c=document.createElement('div'); c.className='depo-card ph'; c.innerHTML='<div><b>Print real '+i+'</b><span>aparece aqui quando você colocar em DEPOIMENTOS</span></div>'; g.appendChild(c); }
+    sec.classList.add('on');
+  }
+
+  // botão fixo no celular
+  var s = document.getElementById('sticky'), hero = document.querySelector('.hero'), fin = document.querySelector('.final');
+  function onScroll(){ s.classList.toggle('on', hero.getBoundingClientRect().bottom < 0 && fin.getBoundingClientRect().top > innerHeight); }
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+})();
+</script>
+</body>
+</html>
